@@ -1,0 +1,238 @@
+.about-page {
+    background-color: var(--color-off-white);
+}
+
+/* Hero Section */
+.about-hero {
+    padding: 8rem 0 4rem;
+    overflow: hidden;
+}
+
+.about-hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+@media (min-width: 1024px) {
+    .about-hero-grid {
+        grid-template-columns: 1fr 1.2fr;
+        padding-left: 6rem;
+    }
+}
+
+.about-hero-text h1 {
+    font-size: clamp(3rem, 6vw, 5rem);
+    color: var(--color-dark-grey);
+    line-height: 1.1;
+    margin-bottom: 2.5rem;
+    font-weight: 500;
+}
+
+.italic-serif {
+    font-family: var(--font-heading);
+    font-style: italic;
+    color: var(--color-gold);
+}
+
+.hero-subtext {
+    font-size: 1.1rem;
+    color: #666;
+    line-height: 1.8;
+    max-width: 450px;
+    margin-bottom: 3rem;
+}
+
+.hero-est {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.hero-est .line {
+    width: 60px;
+    height: 1px;
+    background-color: #ccc;
+}
+
+.est-text {
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    color: #888;
+    font-weight: 600;
+}
+
+.about-hero-image-wrap {
+    position: relative;
+    padding-bottom: 4rem;
+}
+
+.main-hero-img {
+    width: 100%;
+    aspect-ratio: 16/10;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 20px 20px 0px #e1dad1;
+}
+
+.quote-box {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 20%;
+    background-color: #d8cfc0;
+    padding: 2.5rem 3rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.quote-box p {
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #555;
+    line-height: 1.4;
+}
+
+/* Philosophy Section */
+.philosophy-section {
+    padding: var(--spacing-xl) 0;
+}
+
+.philosophy-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 6rem;
+}
+
+@media (min-width: 1024px) {
+    .philosophy-grid {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+}
+
+.section-label {
+    display: block;
+    color: var(--color-gold);
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.philosophy-content h2 {
+    font-size: 3rem;
+    margin-bottom: 2.5rem;
+    color: var(--color-dark-grey);
+}
+
+.philosophy-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+.partners-showcase {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.partner-item {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.second-partner {
+    margin-top: 4rem;
+}
+
+.partner-full-img {
+    width: 100%;
+    aspect-ratio: 1;
+    background-size: cover;
+    background-position: center;
+    filter: grayscale(100%);
+    transition: filter 0.5s ease;
+    border: 1px solid #ddd;
+}
+
+.partner-item:hover .partner-full-img {
+    filter: grayscale(0%);
+}
+
+.partner-info h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.3rem;
+    color: var(--color-dark-grey);
+}
+
+.partner-info span {
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    font-weight: 700;
+    color: var(--color-gold);
+}
+
+/* Team Section */
+.team-section {
+    padding: var(--spacing-xl) 0;
+}
+
+.team-intro {
+    max-width: 600px;
+    margin: 1.5rem auto 0;
+    color: #666;
+}
+
+.partners-grid-simple {
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    flex-wrap: wrap;
+    margin-top: 4rem;
+}
+
+.team-card {
+    text-align: center;
+}
+
+.team-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    margin: 0 auto 1.5rem;
+    filter: grayscale(100%);
+    transition: 0.4s;
+    border: 4px solid white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.team-card:hover .team-img {
+    filter: grayscale(0%);
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .about-hero {
+        padding-top: 6rem;
+    }
+
+    .quote-box {
+        left: 0;
+        padding: 1.5rem 2rem;
+    }
+
+    .partner-item {
+        gap: 1rem;
+    }
+
+    .second-partner {
+        margin-top: 2rem;
+    }
+}

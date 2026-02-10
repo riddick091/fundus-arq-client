@@ -1,0 +1,123 @@
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    padding-bottom: var(--spacing-xl);
+}
+
+@media (min-width: 1024px) {
+    .contact-container {
+        grid-template-columns: 1fr 1.5fr;
+    }
+}
+
+/* Contact Info Side */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.info-card {
+    background-color: var(--color-off-white);
+    padding: 2rem;
+    border-radius: var(--radius-md);
+}
+
+.info-card h3 {
+    color: var(--color-dark-grey);
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+}
+
+.info-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.info-list li {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.info-icon {
+    color: var(--color-gold);
+    flex-shrink: 0;
+    margin-top: 3px;
+}
+
+.info-list strong {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--color-dark-grey);
+    margin-bottom: 0.2rem;
+}
+
+.info-list p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.map-container {
+    background: #eee;
+    height: 300px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+/* Form Side */
+.contact-form-wrapper {
+    background-color: var(--color-white);
+    padding: 2.5rem;
+    border-radius: var(--radius-md);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eee;
+}
+
+.contact-form-wrapper h3 {
+    font-size: 1.8rem;
+    color: var(--color-dark-grey);
+    margin-bottom: 2rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: var(--color-dark-grey);
+    font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1px solid #ddd;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    transition: border-color 0.3s;
+    background-color: #fcfcfc;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-gold);
+    background-color: var(--color-white);
+}
+
+.btn-submit {
+    width: 100%;
+    font-size: 1rem;
+    padding: 1rem;
+}
